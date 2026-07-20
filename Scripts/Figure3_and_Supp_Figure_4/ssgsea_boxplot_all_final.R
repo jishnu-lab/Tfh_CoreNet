@@ -29,11 +29,15 @@ base_output_dir <- "outputs"
 ppi_csv         <- "../../Data/PPS_1_significant_gene_list.csv"
 vinuesa_csv     <- "../../Data/literature_sets/vinuesa_list.csv"
 hart_csv        <- "../../Data/literature_sets/TFH_review_list.csv"
-scenic_csv      <- "../../Data/scenic_all_genes.csv"
 slide_csv       <- "../../Data/cm_pre_tfh_vs_gc_SLIDE_genes.csv"
 extended_csv    <- "../../Data/union_propagation_genes.csv"
 rna_logfc_csv   <- "../../Data/bulk_RNA/rna_earlyvsGC_log2FC.csv"
 
+if (filter_upregulated) {
+  scenic_csv <- "../../Data/scenic_gc_activator_genes.csv"
+} else {
+  scenic_csv <- "../../Data/scenic_all_genes.csv"
+}
 # --- Preset definitions ---
 presets <- list(
   
