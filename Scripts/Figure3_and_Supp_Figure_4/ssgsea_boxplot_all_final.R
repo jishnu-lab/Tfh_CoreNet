@@ -42,29 +42,29 @@ if (filter_upregulated) {
 presets <- list(
   
   "CM-PreTfh_vs_GC-Tfh-SAP" = list(
-    input_rds     = "/ix/djishnu/Alisa/Tfh/Tonsil_scdata/multiome/CM-PreTfh_GC-Tfh_SAP_TonsilAtlas_multiome.rds",
+    input_rds     = "../../Data/sc_files/CM-PreTfh_GC-Tfh_SAP_TonsilAtlas_multiome.rds",
     filter_hiv    = FALSE,
     group_column  = "annotation_20230508",
     group_levels  = c("CM PreTfh", "GC-Tfh-SAP"),
-    save_rds_path = "scGSEA_CM_PreTfhvsTfh_reference_analysis.RSD",
+    save_rds_path = "scGSEA_CM_PreTfhvsTfh_reference_analysis.rds",
     plot_prefix   = "CM_PreTfh_vs_Tfh_"
   ),
   
   "Gut_CM-non-Tfh_vs_GC-Tfh" = list(
-    input_rds     = "/ix/djishnu/Alisa/Tfh/Ribeiro_Collaboration/sc_Data/labels_GUT_nonTfh_Tfh_combo.rds",
+    input_rds     = "../../Data/sc_files/labels_GUT_nonTfh_Tfh_combo.rds",
     filter_hiv    = TRUE,
     group_column  = "cell_type",
     group_levels  = c("non-Tfh", "Tfh"),
-    save_rds_path = "scGSEA_Gut_CM-non-Tfh_vs_GC-Tfh_analysis.RSD",
+    save_rds_path = "scGSEA_Gut_CM-non-Tfh_vs_GC-Tfh_analysis.rds",
     plot_prefix   = "Gut_CMnon_vs_Tfh_"
   ),
   
   "Gut_Th17_vs_GC-Tfh" = list(
-    input_rds     = "/ix/djishnu/Alisa/Tfh/Ribeiro_Collaboration/sc_Data/labels_GUT_Th17_Tfh_combo.rds",
+    input_rds     = "../../Data/sc_files/labels_GUT_Th17_Tfh_combo.rds",
     filter_hiv    = TRUE,
     group_column  = "cell_type",
     group_levels  = c("non-Tfh", "Tfh"),
-    save_rds_path = "scGSEA_Gut_Th17_vs_GC-Tfh_analysis.RSD",
+    save_rds_path = "scGSEA_Gut_Th17_vs_GC-Tfh_analysis.rds",
     plot_prefix   = "Gut_Th17_vs_Tfh_"
   )
 )

@@ -44,7 +44,7 @@ echo "------------------------------------------------------------"
 # --- EDIT-ME: shared paths -------------------------------------------
 SCRIPT="first_degree_interactors_pipeline.py"
 
-HINT_H5="/ix/djishnu/Alisa/Tfh/Network_analysis/data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.h5"
+HINT_H5="../../Data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.h5"
 ALL_HINT_GENES="../../Data/all_hint_genes_list.pkl"
 
 # Literature sets are now CSVs (single 'Genes' column).

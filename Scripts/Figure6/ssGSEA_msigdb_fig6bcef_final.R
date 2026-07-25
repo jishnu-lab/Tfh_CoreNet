@@ -36,7 +36,7 @@ library(ggrepel)
 # Paths -- edit these for your environment
 # -----------------------------------------------------------------------------
 #input_rds  <- "data/labels_GUT_Th17_Tfh_combo.rds"
-input_rds  <- "/../../Data/labels_GUT_Th17_Tfh_combo.rds"
+input_rds  <- "/../../Data/sc_files/labels_GUT_Th17_Tfh_combo.rds"
 output_dir <- "outputs"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
@@ -63,12 +63,12 @@ ssg_seurat = runEscape(combined, method = "ssGSEA", gene.sets = GS.pid, min.size
 # Reorder the levels of the cell_type metadata
 ssg_seurat$cell_type <- factor(ssg_seurat$cell_type, levels = c("non-Tfh", "Tfh"))
 
-#saveRDS(ssg_seurat, file.path(output_dir, "scGSEA_hallmark_pathway_analysis_Th17_PLWHIV.RSD"))
-saveRDS(ssg_seurat, file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.RSD"))
+#saveRDS(ssg_seurat, file.path(output_dir, "scGSEA_hallmark_pathway_analysis_Th17_PLWHIV.rsd"))
+saveRDS(ssg_seurat, file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.rds"))
 
 #Alternatively Load it in:
-#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_hallmark_pathway_analysis_Th17_PLWHIV.RSD"))
-#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.RSD"))
+#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_hallmark_pathway_analysis_Th17_PLWHIV.rds"))
+#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.rds"))
 ###########################################################################
 
 
@@ -126,7 +126,7 @@ write.csv(summary_df, file.path(output_dir, "pid_ssGSEA_Gut_GCTfh_vs_Th17_summar
 
 #Heat Plot
 ########################################################################
-#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.RSD"))
+#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.rds"))
 #summary_df <- read.csv(file.path(output_dir, "pid_ssGSEA_Gut_GCTfh_vs_Th17_summary_PLWHIV.csv"))
 
 top15 <- summary_df %>%
@@ -159,10 +159,10 @@ ggplot(top15, aes(x = column, y = Pathway, fill = Cliffs_Delta)) +
 # Per-pathway boxplots for selected gene sets
 ########################################################################
 # Toggle which library to load by uncommenting one of the pairs below.
-ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.RSD"))
+ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_pid_pathway_analysis_Th17_PLWHIV.rds"))
 summary_df <- read.csv(file.path(output_dir, "pid_ssGSEA_Gut_GCTfh_vs_Th17_summary_PLWHIV.csv"))
 
-#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_hallmark_pathway_analysis_Th17_PLWHIV.RSD"))
+#ssg_seurat <- readRDS(file.path(output_dir, "scGSEA_hallmark_pathway_analysis_Th17_PLWHIV.rds"))
 #summary_df <- read.csv(file.path(output_dir, "hallmark_ssGSEA_Gut_GCTfh_vs_Th17_summary_PLWHIV.csv"))
 
 # Specify gene set to plot

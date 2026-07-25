@@ -14,7 +14,7 @@ library(Cairo)
 
 #Subset to groups of interest
 ###########################################################################
-seurat_obj <- readRDS('../../Data/sc_rds/spatial_human_tonsil_no_naive.RSD')
+seurat_obj <- readRDS('../../Data/sc_files/spatial_human_tonsil.rds')
 
 seurat_obj@meta.data$cell_type
 seurat_obj@reductions$spatial
@@ -60,8 +60,8 @@ DefaultAssay(subset_seurat) <- "originalexp"
 
 subset_seurat[["originalexp"]]@data[1:5, 1:5]
 
-saveRDS(subset_seurat, file = "../../Data/sc_rds/spatial_human_tonsil_no_naive_subset.RSD")
-subset_seurat <- readRDS("../../Data/sc_rds/spatial_human_tonsil_no_naive_subset.RSD")
+saveRDS(subset_seurat, file = "../../Data/sc_files/spatial_human_tonsil_no_naive_subset.rsd")
+subset_seurat <- readRDS("../../Data/sc_files/spatial_human_tonsil_no_naive_subset.rsd")
 
 #Load in the sets of interest - I had a bunch of different .csv, .gmt, .txt etc
 ###########################################################################
@@ -102,7 +102,7 @@ row.names(ssg_seurat@assays$escape.ssGSEA)
 
 #subset_seurat$cell_type <- factor(subset_seurat$cell_type, levels = c("T_follicular_helper", "T_CD4"))
 
-saveRDS(ssg_seurat, file = "../../Data/sc_rds/human_tonsil_spatial_ssGSEA_analysis_Tfh.RSD")
+saveRDS(ssg_seurat, file = "../../Data/sc_files/human_tonsil_spatial_ssGSEA_analysis_Tfh.rds")
 
 my_comparison <- list(c("Tfh", "CD4 T-Cell"))
 

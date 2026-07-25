@@ -54,7 +54,7 @@ perms <- 1000
 # Paths -- edit these for your environment
 # -----------------------------------------------------------------------------
 #ppi_file    <- "data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.txt"
-ppi_file    <- "/ix/djishnu/Alisa/Tfh/Network_analysis/data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.txt"
+ppi_file    <- "../../Data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.txt"
 module_file <- "../../Data/pps_taiji_unique_genes_df.txt"
 output_dir  <- "outputs"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)

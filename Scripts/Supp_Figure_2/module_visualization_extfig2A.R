@@ -7,10 +7,6 @@ rm(list = ls())
 library(viridis)
 library(readr)
 
-
-#PPISig <- read.csv("/ix/djishnu/Alisa/Tfh/ForPaper/first_degree_int/pps_protein_pairs_sig_genes_df.csv")
-#ref <- read.table("/ix/djishnu/Javad/RA/Data/HomoSapiens_binary_co_complex_union.txt")
-
 PPISig <- read.csv("../../Data/CoreNet_PPI_protein_pairs_sig_genes_df.csv")
 ref <- read.table("../../Data/HomoSapiens_binary_co_complex_union.txt")
 
@@ -28,9 +24,9 @@ colnames(allPPI) <- colnames(PPISig)
 
 #merged_data <- strsplit(read_file("../../Data/merged_output_PPS_1_edited.txt"), "\n")[[1]]
 #merged_list <- lapply(merged_data, function(x) strsplit(x, "\t")[[1]])
-#saveRDS(merged_list, "../../Data/merged_output.RDS")
+#saveRDS(merged_list, "../../Data/merged_output.rds")
 
-#Modules <- readRDS("/ix/djishnu/Alisa/Tfh/ForPaper/process_network_prop_output/merged_output.RDS")
+#Modules <- readRDS("/ix/djishnu/Alisa/Tfh/ForPaper/process_network_prop_output/merged_output.rds")
 Modules <- readRDS("../../Data/merged_output.rds")
 #Make a module for reference subset
 Modules[[28]] <- unique(c(refS$Prot_1,refS$Prot_2))

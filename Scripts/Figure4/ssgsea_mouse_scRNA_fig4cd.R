@@ -15,7 +15,7 @@ library(effsize)  # for Cliff's delta
 ###########################################################################
 
 # --- Input data ---
-input_rds <- "/ix3/djishnu/Alisa/Tfh/mouse_scRNA/mouse_scRNA.rds"
+input_rds <- "../../Data/sc_files/mouse_scRNA.rds"
 
 # --- Cell group metadata ---
 group_column  <- "cell_type"
@@ -32,7 +32,7 @@ taiji_csv    <- "../../Data/GRN_genes_all_sets_152.csv"
 biomart_csv  <- "../../Data/mart_export.txt"
 
 # --- Output paths ---
-save_rds_path <- "outputs/scGSEA_modules_pathway_analysis_mouse_Tfh_RestingT.RSD"
+save_rds_path <- "outputs/scGSEA_modules_pathway_analysis_mouse_Tfh_RestingT.rds"
 output_dir    <- "outputs"
 plot_prefix   <- "mouse_geyser_Tfh_vs_RestingT_"
 summary_csv   <- file.path(output_dir, "cliffs_delta_summary_Tfh_vs_RestingT.csv")

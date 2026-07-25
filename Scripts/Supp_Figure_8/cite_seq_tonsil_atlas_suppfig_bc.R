@@ -21,8 +21,8 @@ library(tibble)
 # -----------------------------------------------------------------------------
 # Paths -- edit these for your environment
 # -----------------------------------------------------------------------------
-cd4_rds       <- "/ix/djishnu/Alisa/Tfh/testing_for_github/Data/cd4_subset_azimuth.rds"
-matched_csv   <- "adt_gene_matches_full.csv"
+cd4_rds       <- "../../Data/sc_files/cd4_subset_azimuth.rds"
+matched_csv   <- "../../Data/adt_gene_matches_full.csv"
 output_dir    <- "outputs"
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 

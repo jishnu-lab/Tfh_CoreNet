@@ -11,14 +11,8 @@ from networkx.algorithms.approximation import steiner_tree
 from tqdm import tqdm
 from itertools import combinations
 
-ppi = h5py.File('/ix/djishnu/Alisa/Tfh/Network_analysis/data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.h5', 'r')
+ppi = h5py.File('../../Data/HomoSapiens_binary_co_complex_Feb2023_1_ppr_0.4.h5', 'r')
 hint_data = ppi['edges']
-
-#with open("/ix/djishnu/Alisa/Tfh/Vinuesa_updated_list.txt", "r") as file:
-#    Vinuesa_review = file.read().strip()  # Read and remove any leading/trailing spaces
-    
-# Convert string to set
-#Vinuesa_review_gene_set = ast.literal_eval(Vinuesa_review)
 
 vinuesa_df = pd.read_csv("../../Data/literature_sets/vinuesa_list.csv")
 Vinuesa_review_gene_set = set(vinuesa_df['Genes'].dropna().astype(str).str.strip())

@@ -4,8 +4,8 @@ library(effsize)
 
 source("CalcCliffDelta_Helper.R")
 
-Tfh_Tfh2_subset <- readRDS('/ix/djishnu/Alisa/Tfh/ForPaper/Resubmission/groom_comparisons/multiome_tonsil_atalas_tfh2_analysis/Tfh_Tfh2_multiome_subset_nocycT.rds')
-CM_Tfh2_subset <- readRDS('/ix/djishnu/Alisa/Tfh/ForPaper/Resubmission/groom_comparisons/multiome_tonsil_atalas_tfh2_analysis/CM_Tfh2_multiome_subset_nocyclT.rds')
+Tfh_Tfh2_subset <- readRDS('../../Data/Tfh_Tfh2_multiome_subset_nocycT.rds')
+CM_Tfh2_subset <- readRDS('../../Data/CM_Tfh2_multiome_subset_nocyclT.rds')
 
 plot_1 <- DimPlot(CM_Tfh2_subset, reduction = "umap", group.by = "Tfh_final", label = TRUE, cols = c("red", "blue"))
 plot_1
